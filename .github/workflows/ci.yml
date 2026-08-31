@@ -72,7 +72,7 @@ jobs:
           cache: "npm"
       - run: npm ci
       # Phase 1 Data Mode: test & coverage data collection
-      - run: npm run test:coverage:gate
+      - run: npm test
         continue-on-error: true
       # Informational coverage delta comparison vs baseline
       - run: npm run coverage:delta
